@@ -13,6 +13,29 @@
 # Facebook 相关
 ||meta.com
 
+# Google
+||bard.google.com
+||gemini.google.com
+||go.dev
+
+# OpenAI
+||chatgpt.com
+||openai.com
+
+# 云商
+||cloudflare.com
+||reliablesite.net
+||sharktech.net
+
+# CDN
+## 网宿
+||cdnetworks.com
+
+# 跃迁维度
+||apiqik.com
+||apiqik.online
+||vexlycloud.com
+
 ||1password.com
 ||51cg10.com
 ||amazon.com
@@ -21,22 +44,16 @@
 ||apache.org
 ||archive.vn
 ||atomicorp.com
-||bard.google.com
 ||bing.com
-||chatgpt.com
 ||civitai.com
 ||clickhouse.com
-||cloudflare.com
 ||docker.com
 ||emeditor.com
-||gemini.google.com
 ||gitbook.com
 ||gitbook.io
 ||github.com
 ||github.io
-||go.dev
 ||greasyfork.org
-||grok.com
 ||ieee.org
 ||java.com
 ||jenkins.io
@@ -49,7 +66,6 @@
 ||mozilla.net
 ||netsarang.com
 ||nodejs.org
-||openai.com
 ||oracle.com
 ||ossinsight.io
 ||php.net
